@@ -1,0 +1,7 @@
+client_id,client_name,country,currency,gst_registered,gstin,lut_on_file,billing_calendar_id
+CLT-01,Kaveri Retail Pvt Ltd,IN,INR,true,29AACC2951F1Z9,false,HOL-BLR
+CLT-02,Sahyadri Logistics Ltd,IN,INR,true,27AADC9385B1Z4,false,HOL-PUN
+CLT-03,Nilgiri Health Systems Pvt Ltd,IN,INR,true,33AAEC7891H1Z8,false,HOL-BLR
+CLT-04,Brightwater Insurance Inc,US,USD,false,,true,HOL-BLR
+CLT-05,Northfield Analytics LLC,US,USD,false,,false,HOL-BLR
+CLT-06,Deccan Fintech Pvt Ltd,IN,INR,true,36AAHC4931A1Z2,false,HOL-PUN

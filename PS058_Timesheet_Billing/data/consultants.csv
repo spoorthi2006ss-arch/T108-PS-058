@@ -1,0 +1,26 @@
+consultant_id,consultant_name,grade,location,holiday_calendar_id,cost_rate,manager_id
+CON-001,Meena Joshi,G5,Bengaluru,HOL-BLR,2175.00,
+CON-002,Jyothi Shetty,G5,Pune,HOL-PUN,2175.00,
+CON-003,Ishita Khan,G3,Bengaluru,HOL-BLR,1250.00,CON-001
+CON-004,Ravi Murthy,G2,Pune,HOL-PUN,900.00,CON-002
+CON-005,Yashwanth Joshi,G3,Bengaluru,HOL-BLR,1325.00,CON-001
+CON-006,Chetan Jain,G2,Bengaluru,HOL-BLR,925.00,CON-001
+CON-007,Girish Chowdhury,G4,Bengaluru,HOL-BLR,1725.00,CON-001
+CON-008,Sahana Kulkarni,G1,Bengaluru,HOL-BLR,700.00,CON-001
+CON-009,Varsha Joshi,G3,Bengaluru,HOL-BLR,1275.00,CON-001
+CON-010,Pavithra Sharma,G2,Bengaluru,HOL-BLR,900.00,CON-001
+CON-011,Tejas Menon,G3,Pune,HOL-PUN,1325.00,CON-002
+CON-012,Rekha Shetty,G5,Bengaluru,HOL-BLR,2175.00,CON-001
+CON-013,Ishita Prabhu,G2,Bengaluru,HOL-BLR,975.00,CON-001
+CON-014,Sahana Chowdhury,G1,Bengaluru,HOL-BLR,650.00,CON-001
+CON-015,Vidya Menon,G3,Bengaluru,HOL-BLR,1250.00,CON-001
+CON-016,Ishita Shetty,G4,Bengaluru,HOL-BLR,1725.00,CON-001
+CON-017,Shivaraj Murthy,G3,Bengaluru,HOL-BLR,1325.00,CON-001
+CON-018,Venkatesh Jain,G2,Bengaluru,HOL-BLR,975.00,CON-001
+CON-019,Pooja Rao,G4,Bengaluru,HOL-BLR,1725.00,CON-001
+CON-020,Basavaraj Agarwal,G1,Pune,HOL-PUN,650.00,CON-002
+CON-021,Arjun Menon,G2,Bengaluru,HOL-BLR,900.00,CON-001
+CON-022,Sandeep Nair,G2,Pune,HOL-PUN,900.00,CON-002
+CON-023,Manjula Patil,G1,Pune,HOL-PUN,650.00,CON-002
+CON-024,Usha Verma,G2,Bengaluru,HOL-BLR,975.00,CON-001
+CON-025,Mohan Iyer,G1,Bengaluru,HOL-BLR,725.00,CON-001
